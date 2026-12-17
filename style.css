@@ -1,0 +1,37 @@
+#heading{
+    font-family: Coiny; 
+    color: rgb(41, 147, 200);
+    justify-self: center;
+    align-self: center;
+    font-size: 5em;
+    text-shadow: 0.1em 0.05em 0 rgb(145, 203, 232);
+    margin: 0px;
+    padding-top: 10px;
+}
+
+#header{
+    height:150px;
+    background-color: rgb(220, 250, 255);
+    pointer-events: none;
+}
+
+body{
+    margin: 0px;
+    font-size: large;
+}
+
+p{
+    font-family: Capriola;
+    justify-self: center;
+}
+
+#Q1{
+    font-family: Capriola;
+    justify-self: center;
+}
+
+#submitQ1{
+    width: 150px;
+    height: auto;
+    justify-self: center;
+}
